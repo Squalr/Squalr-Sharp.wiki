@@ -1,6 +1,6 @@
 I'll just give a super brief overview of how this works while I try and get the wiki together.
 
-Here is a (**very** crude, perhaps slightly inaccurate) image of the architecture. Just follow a different colors for the different use cases:
+Here is a (**very** crude, perhaps slightly inaccurate) image of the architecture. Just follow the different colors for the different use cases:
 
 ![Architecture](http://i.imgur.com/n8Zb5as.png)
 
