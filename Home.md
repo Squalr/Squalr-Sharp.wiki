@@ -5,6 +5,7 @@ Here is a (**very** crude, perhaps slightly inaccurate) image of the architectur
 ![Architecture](http://i.imgur.com/n8Zb5as.png)
 
 ### Purple - Engine:
+Exposes the following APIs:
 - Input: Access to user input (mouse, controller, keyboard)
 - Graphics: To be used for graphics injection. Right now only DirectX injection kinda works, but even then it needs a lot of work.
 - Managed object resolver: Resolves the addresses of .NET or (in the future) Java objects in an external process.
