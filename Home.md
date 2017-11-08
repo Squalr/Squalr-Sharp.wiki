@@ -8,7 +8,7 @@ This wiki is the main source of documentation for two groups: **developers** con
 |----------------------------|-------------------------------|---------------------------|
 | [[/images/help.png]] | [[/images/tools.png]] | [[/images/database.png]] |
 | [About Squalr](About-Squalr) | [Cheat Development](Cheat-Development) | [Technical Documentation](Squalr-Technical-Documentation)|
-| Introducing Squalr - why we built it and what it does | A step-by-step guide to developing cheats with Squalr | Detailed technical documentation on Squalr and its subsystems |
+| What Squalr does at a high level, and how it does it. | A step-by-step guide to developing cheats with Squalr | Detailed technical documentation on Squalr and its subsystems |
 
 ## Questions or need help?
 
