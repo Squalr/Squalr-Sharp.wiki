@@ -14,7 +14,7 @@ Planned Features:
 * Managed/Unmanaged DLL Injection
 
 ### More information
-For more information, check out the [Squalr website](https://sqaulr.com.com).
+For more information, check out the [Squalr website](https://squalr.com).
 
 ### Additional support / resources
 To get in touch, check out our [Contact page](Contact)
